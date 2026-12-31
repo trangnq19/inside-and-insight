@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 250" width="1120" height="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Deploy flow: generators, data files, quality gate, build, deploy; a failed gate keeps the previous build</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1120" height="250" fill="#ffffff"/>
+
+<g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M190 72.0H237"/>
+<path d="M410 72.0H457"/>
+<path d="M630 72.0H697"/>
+<path d="M870 72.0H927"/>
+<path d="M545.0 104V162"/>
+</g>
+<rect x="20" y="40" width="170" height="64" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="170" x="105.0" y="68.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Generators</text>
+<text data-b="170" x="105.0" y="87.0" text-anchor="middle" font-size="12.5" fill="#57606a">run every morning</text>
+<rect x="240" y="40" width="170" height="64" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="170" x="325.0" y="68.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Data files</text>
+<text data-b="170" x="325.0" y="87.0" text-anchor="middle" font-size="12.5" fill="#57606a">in the repository</text>
+<rect x="460" y="40" width="170" height="64" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="170" x="545.0" y="68.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Quality gate</text>
+<text data-b="170" x="545.0" y="87.0" text-anchor="middle" font-size="12.5" fill="#57606a">5 layers of checks</text>
+<rect x="700" y="40" width="170" height="64" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="170" x="785.0" y="68.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Build</text>
+<text data-b="170" x="785.0" y="87.0" text-anchor="middle" font-size="12.5" fill="#57606a">vite build</text>
+<rect x="930" y="40" width="170" height="64" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="170" x="1015.0" y="68.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Deploy</text>
+<text data-b="170" x="1015.0" y="87.0" text-anchor="middle" font-size="12.5" fill="#57606a">new numbers go live</text>
+<rect x="430" y="165" width="230" height="56" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.2"/>
+<text data-b="230" x="545.0" y="189.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Stop</text>
+<text data-b="230" x="545.0" y="208.0" text-anchor="middle" font-size="12.5" fill="#57606a">the live site keeps yesterday&#x27;s build</text>
+<text x="663.5" y="64.0" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">pass</text>
+<text x="553.0" y="137.0" text-anchor="start" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">fail</text>
+</svg>

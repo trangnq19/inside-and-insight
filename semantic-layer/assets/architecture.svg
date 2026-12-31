@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Metrics are written once in YAML and synchronized into a guide for Claude; a colleague asks a question; Claude confirms the meaning, reads the datamart through MCP and checks the number before it answers</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1120" height="520" fill="#ffffff"/>
+
+<g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M220 85.0H327"/>
+<path d="M120 125V153H740V128"/>
+<path d="M220 250.0H327"/>
+<path d="M530 250.0H637"/>
+<path d="M840 250.0H917"/>
+<path d="M430 125V207"/>
+<path d="M430.0 290V377"/>
+<path d="M530 420.0H637"/>
+<path d="M330 420.0H223"/>
+<path d="M120.0 380V293"/>
+</g>
+<text x="20" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">DEFINE ONCE</text>
+<text x="330" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">KEEP IN SYNC</text>
+<text x="20" y="193" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">ASK</text>
+<text x="640" y="193" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">READ THE DATA</text>
+<text x="450" y="363" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">CHECK, THEN ANSWER</text>
+<rect x="20" y="45" width="200" height="80" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="200" x="120.0" y="72.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">YAML files</text>
+<text data-b="200" x="120.0" y="91.5" text-anchor="middle" font-size="12.5" fill="#57606a">metrics, tables,</text>
+<text data-b="200" x="120.0" y="108.5" text-anchor="middle" font-size="12.5" fill="#57606a">ways to divide the data</text>
+<rect x="330" y="45" width="200" height="80" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="200" x="430.0" y="72.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Guide for Claude</text>
+<text data-b="200" x="430.0" y="91.5" text-anchor="middle" font-size="12.5" fill="#57606a">created from the YAML,</text>
+<text data-b="200" x="430.0" y="108.5" text-anchor="middle" font-size="12.5" fill="#57606a">read before any data</text>
+<rect x="640" y="45" width="200" height="80" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="200" x="740.0" y="72.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Test questions</text>
+<text data-b="200" x="740.0" y="91.5" text-anchor="middle" font-size="12.5" fill="#57606a">known answers, run</text>
+<text data-b="200" x="740.0" y="108.5" text-anchor="middle" font-size="12.5" fill="#57606a">after every change</text>
+<rect x="20" y="210" width="200" height="80" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="200" x="120.0" y="237.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Product owner</text>
+<text data-b="200" x="120.0" y="256.5" text-anchor="middle" font-size="12.5" fill="#57606a">asks in plain words,</text>
+<text data-b="200" x="120.0" y="273.5" text-anchor="middle" font-size="12.5" fill="#57606a">confirms the meaning</text>
+<rect x="330" y="210" width="200" height="80" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="200" x="430.0" y="237.5" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Claude</text>
+<text data-b="200" x="430.0" y="256.5" text-anchor="middle" font-size="12.5" fill="#ffffff">finds the definition,</text>
+<text data-b="200" x="430.0" y="273.5" text-anchor="middle" font-size="12.5" fill="#ffffff">asks if a word is unclear</text>
+<rect x="640" y="210" width="200" height="80" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="200" x="740.0" y="237.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">MCP</text>
+<text data-b="200" x="740.0" y="256.5" text-anchor="middle" font-size="12.5" fill="#57606a">the connection between</text>
+<text data-b="200" x="740.0" y="273.5" text-anchor="middle" font-size="12.5" fill="#57606a">Claude and the data</text>
+<rect x="920" y="210" width="180" height="80" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="180" x="1010.0" y="246.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Product datamart</text>
+<text data-b="180" x="1010.0" y="265.0" text-anchor="middle" font-size="12.5" fill="#57606a">tested tables</text>
+<rect x="330" y="380" width="200" height="80" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="200" x="430.0" y="407.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Compare</text>
+<text data-b="200" x="430.0" y="426.5" text-anchor="middle" font-size="12.5" fill="#57606a">with a second source or</text>
+<text data-b="200" x="430.0" y="443.5" text-anchor="middle" font-size="12.5" fill="#57606a">a second way to count</text>
+<rect x="640" y="380" width="200" height="80" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="200" x="740.0" y="407.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Answer</text>
+<text data-b="200" x="740.0" y="426.5" text-anchor="middle" font-size="12.5" fill="#57606a">the number and</text>
+<text data-b="200" x="740.0" y="443.5" text-anchor="middle" font-size="12.5" fill="#57606a">its definition</text>
+<rect x="20" y="380" width="200" height="80" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.2"/>
+<text data-b="200" x="120.0" y="407.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">No number yet</text>
+<text data-b="200" x="120.0" y="426.5" text-anchor="middle" font-size="12.5" fill="#57606a">find the reason,</text>
+<text data-b="200" x="120.0" y="443.5" text-anchor="middle" font-size="12.5" fill="#57606a">ask again</text>
+<text x="560.0" y="506" text-anchor="middle" font-size="12" fill="#57606a">The same definition is used for every person who asks.</text>
+<text x="273.5" y="77.0" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">sync script</text>
+<text x="583.5" y="412.0" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">agree</text>
+<text x="276.5" y="412.0" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">disagree</text>
+</svg>

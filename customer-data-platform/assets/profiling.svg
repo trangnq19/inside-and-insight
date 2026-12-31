@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Six questions of user profiling with the data and the answers for Minh: individual in Ho Chi Minh City; 3 orders in 30 days, 4 before, two services; no subscription and no recent code; no recent visit to the booking; one ticket and a score of 3; stage declining. With orders only the action is a discount, with the full profile the action is to solve the problem first</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1120" height="560" fill="#ffffff"/>
+
+<g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M290 75.0H327"/>
+<path d="M580 75.0H617"/>
+<path d="M290 151.0H327"/>
+<path d="M580 151.0H617"/>
+<path d="M290 227.0H327"/>
+<path d="M580 227.0H617"/>
+<path d="M290 303.0H327"/>
+<path d="M580 303.0H617"/>
+<path d="M290 379.0H327"/>
+<path d="M580 379.0H617"/>
+<path d="M290 455.0H327"/>
+<path d="M580 455.0H617"/>
+<path d="M840 151.0H897"/>
+<path d="M840 379.0H897"/>
+<path d="M840 455.0H1000.0V428"/>
+</g>
+<text x="20" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">SIX QUESTIONS</text>
+<text x="330" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">DATA IN THE PROFILE</text>
+<text x="620" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">EXAMPLE: MINH</text>
+<text x="900" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">WHAT TO DO?</text>
+<rect x="20" y="46" width="270" height="58" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="270" x="155.0" y="79.5" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Who is it?</text>
+<rect x="330" y="46" width="250" height="58" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="250" x="455.0" y="79.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">City, type of customer</text>
+<rect x="620" y="46" width="220" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="220" x="730.0" y="79.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Individual, HCM</text>
+<rect x="20" y="122" width="270" height="58" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="270" x="155.0" y="155.5" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">What do they order?</text>
+<rect x="330" y="122" width="250" height="58" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="250" x="455.0" y="155.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Orders, services used</text>
+<rect x="620" y="122" width="220" height="58" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="220" x="730.0" y="155.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">3 orders, 4 before</text>
+<rect x="20" y="198" width="270" height="58" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="270" x="155.0" y="231.5" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">How do they pay?</text>
+<rect x="330" y="198" width="250" height="58" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="250" x="455.0" y="231.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Subscription, codes</text>
+<rect x="620" y="198" width="220" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="220" x="730.0" y="231.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Never subscribed</text>
+<rect x="20" y="274" width="270" height="58" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="270" x="155.0" y="307.5" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">What do they do in the app?</text>
+<rect x="330" y="274" width="250" height="58" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="250" x="455.0" y="307.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Visits, booking opened</text>
+<rect x="620" y="274" width="220" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="220" x="730.0" y="307.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">No open booking</text>
+<rect x="20" y="350" width="270" height="58" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="270" x="155.0" y="383.5" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Are they satisfied?</text>
+<rect x="330" y="350" width="250" height="58" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="250" x="455.0" y="383.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Tickets, last score</text>
+<rect x="620" y="350" width="220" height="58" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="220" x="730.0" y="383.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">1 ticket, score 3</text>
+<rect x="20" y="426" width="270" height="58" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="270" x="155.0" y="459.5" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Where are they now?</text>
+<rect x="330" y="426" width="250" height="58" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="250" x="455.0" y="459.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">One of seven stages</text>
+<rect x="620" y="426" width="220" height="58" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="220" x="730.0" y="459.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Declining</text>
+<rect x="900" y="105" width="200" height="92" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.2"/>
+<text data-b="200" x="1000.0" y="147.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">With orders only</text>
+<text data-b="200" x="1000.0" y="166.0" text-anchor="middle" font-size="12.5" fill="#57606a">send a discount</text>
+<rect x="900" y="333" width="200" height="92" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="200" x="1000.0" y="366.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">With the full profile</text>
+<text data-b="200" x="1000.0" y="385.5" text-anchor="middle" font-size="12.5" fill="#57606a">solve the problem</text>
+<text data-b="200" x="1000.0" y="402.5" text-anchor="middle" font-size="12.5" fill="#57606a">first</text>
+<text x="560.0" y="546" text-anchor="middle" font-size="12" fill="#57606a">The orders alone and the full profile lead to different decisions for the same customer.</text>
+
+</svg>

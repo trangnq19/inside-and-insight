@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 475" width="1120" height="475" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Three questions about one drop: the product owner asks how many and the Semantic Layer answers; the growth team asks where and Analytics Space answers; both ask why and Insight Hub answers; the product datamart is the foundation</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1120" height="475" fill="#ffffff"/>
+
+<g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M180 88.0H227"/>
+<path d="M510 88.0H557"/>
+<path d="M780 88.0H827"/>
+<path d="M180 200.0H227"/>
+<path d="M510 200.0H557"/>
+<path d="M780 200.0H827"/>
+<path d="M180 312.0H227"/>
+<path d="M510 312.0H557"/>
+<path d="M780 312.0H827"/>
+</g>
+<text x="20" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">WHO ASKS</text>
+<text x="230" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">THE QUESTION</text>
+<text x="560" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">WHERE THEY ASK</text>
+<text x="830" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">THE ANSWER (EXAMPLE DATA)</text>
+<rect x="20" y="46" width="160" height="84" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="160" x="100.0" y="92.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Product owner</text>
+<rect x="230" y="46" width="280" height="84" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="280" x="370.0" y="92.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">“How many users were active?”</text>
+<rect x="560" y="46" width="220" height="84" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="220" x="670.0" y="84.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Semantic Layer</text>
+<text data-b="220" x="670.0" y="103.0" text-anchor="middle" font-size="12.5" fill="#57606a">ask Claude in plain words</text>
+<rect x="830" y="46" width="270" height="84" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="270" x="965.0" y="84.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">499 in June, 504 in May</text>
+<text data-b="270" x="965.0" y="103.0" text-anchor="middle" font-size="12.5" fill="#57606a">with the definition used</text>
+<rect x="20" y="158" width="160" height="84" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="160" x="100.0" y="204.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Growth team</text>
+<rect x="230" y="158" width="280" height="84" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="280" x="370.0" y="204.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">“Which users did we lose?”</text>
+<rect x="560" y="158" width="220" height="84" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="220" x="670.0" y="196.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Analytics Space</text>
+<text data-b="220" x="670.0" y="215.0" text-anchor="middle" font-size="12.5" fill="#57606a">drag and drop, no code</text>
+<rect x="830" y="158" width="270" height="84" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="270" x="965.0" y="196.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Bank top-up: 186 to 170</text>
+<text data-b="270" x="965.0" y="215.0" text-anchor="middle" font-size="12.5" fill="#57606a">wallet top-up: 438 to 440</text>
+<rect x="20" y="270" width="160" height="84" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="160" x="100.0" y="316.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Both teams</text>
+<rect x="230" y="270" width="280" height="84" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="280" x="370.0" y="316.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">“Why did they stop?”</text>
+<rect x="560" y="270" width="220" height="84" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="220" x="670.0" y="308.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Insight Hub</text>
+<text data-b="220" x="670.0" y="327.0" text-anchor="middle" font-size="12.5" fill="#57606a">search what users said</text>
+<rect x="830" y="270" width="270" height="84" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="270" x="965.0" y="308.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">“I thought it failed.”</text>
+<text data-b="270" x="965.0" y="327.0" text-anchor="middle" font-size="12.5" fill="#57606a">4 of 9 interviewed bank users</text>
+<rect x="20" y="390" width="1080" height="64" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="1080" x="560.0" y="418.0" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Product Datamart</text>
+<text data-b="1080" x="560.0" y="437.0" text-anchor="middle" font-size="12.5" fill="#ffffff">the foundation: corrects the raw payment data once, for both tools that show numbers</text>
+
+</svg>

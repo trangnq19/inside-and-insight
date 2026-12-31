@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 290" width="1120" height="290" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Daily operation: check the sources, build, test, compare, check the number of changes, send and count; if a check fails nothing is sent and the messaging tool keeps yesterday&#x27;s profiles</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1120" height="290" fill="#ffffff"/>
+
+<g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M156 80.0H174"/>
+<path d="M313 80.0H331"/>
+<path d="M470 80.0H488"/>
+<path d="M627 80.0H645"/>
+<path d="M784 80.0H802"/>
+<path d="M941 80.0H959"/>
+<path d="M88 115V220H331"/>
+<path d="M402.0 115V187"/>
+<path d="M716 115V187"/>
+</g>
+<text x="20" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">01:00</text>
+<rect x="20" y="45" width="136" height="70" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="136" x="88.0" y="76.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Check sources</text>
+<text data-b="136" x="88.0" y="95.0" text-anchor="middle" font-size="12.5" fill="#57606a">is all data here?</text>
+<text x="177" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">01:15</text>
+<rect x="177" y="45" width="136" height="70" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="136" x="245.0" y="76.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Build</text>
+<text data-b="136" x="245.0" y="95.0" text-anchor="middle" font-size="12.5" fill="#57606a">the new profiles</text>
+<text x="334" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">01:45</text>
+<rect x="334" y="45" width="136" height="70" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="136" x="402.0" y="76.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Test</text>
+<text data-b="136" x="402.0" y="95.0" text-anchor="middle" font-size="12.5" fill="#57606a">are they correct?</text>
+<text x="491" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">02:00</text>
+<rect x="491" y="45" width="136" height="70" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="136" x="559.0" y="76.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Compare</text>
+<text data-b="136" x="559.0" y="95.0" text-anchor="middle" font-size="12.5" fill="#57606a">with what was sent</text>
+<text x="648" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">02:10</text>
+<rect x="648" y="45" width="136" height="70" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="136" x="716.0" y="76.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Check volume</text>
+<text data-b="136" x="716.0" y="95.0" text-anchor="middle" font-size="12.5" fill="#57606a">is it a normal day?</text>
+<text x="805" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">02:15</text>
+<rect x="805" y="45" width="136" height="70" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="136" x="873.0" y="76.0" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Send</text>
+<text data-b="136" x="873.0" y="95.0" text-anchor="middle" font-size="12.5" fill="#ffffff">in batches of 500</text>
+<text x="962" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">03:00</text>
+<rect x="962" y="45" width="136" height="70" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="136" x="1030.0" y="76.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Count</text>
+<text data-b="136" x="1030.0" y="95.0" text-anchor="middle" font-size="12.5" fill="#57606a">did all arrive?</text>
+<rect x="334" y="190" width="452" height="60" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.2"/>
+<text data-b="452" x="560.0" y="216.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Stop: send nothing</text>
+<text data-b="452" x="560.0" y="235.0" text-anchor="middle" font-size="12.5" fill="#57606a">the tool keeps the profiles of yesterday</text>
+<text x="190" y="212" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">no</text>
+<text x="412" y="155" text-anchor="start" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">no</text>
+<text x="726" y="155" text-anchor="start" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">no</text>
+</svg>

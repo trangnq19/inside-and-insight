@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Cube build: four transactions; Python lists the four combinations of two fields; one SQL query with GROUPING SETS counts all of them; the nine result rows are the cube file; the browser reads the rows it needs</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1120" height="520" fill="#ffffff"/>
+
+<g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M300 110.0H337"/>
+<path d="M490 110.0H527"/>
+<path d="M750 110.0H787"/>
+<path d="M945 290V398H633"/>
+<path d="M220 398.0H337"/>
+</g>
+<text x="20" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">1 · DETAILED TABLE</text>
+<text x="320" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">2 · PYTHON LISTS</text>
+<text x="530" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">3 · BIGQUERY COUNTS</text>
+<text x="790" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">4 · CUBE FILE: STORED ANSWERS</text>
+<rect x="20" y="50" width="280" height="24" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="28" y="66.1" font-size="12" fill="#1f2328" font-weight="600">txn</text>
+<text x="78" y="66.1" font-size="12" fill="#1f2328" font-weight="600">user</text>
+<text x="128" y="66.1" font-size="12" fill="#1f2328" font-weight="600">month</text>
+<text x="178" y="66.1" font-size="12" fill="#1f2328" font-weight="600">rail</text>
+<text x="248" y="66.1" font-size="12" fill="#1f2328" font-weight="600">amount</text>
+<rect x="20" y="74" width="280" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="28" y="90.1" font-size="12" fill="#1f2328">t1</text>
+<text x="78" y="90.1" font-size="12" fill="#1f2328">A</text>
+<text x="128" y="90.1" font-size="12" fill="#1f2328">Jun</text>
+<text x="178" y="90.1" font-size="12" fill="#1f2328">wallet</text>
+<text x="248" y="90.1" font-size="12" fill="#1f2328">100</text>
+<rect x="20" y="98" width="280" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="28" y="114.1" font-size="12" fill="#1f2328">t2</text>
+<text x="78" y="114.1" font-size="12" fill="#1f2328">A</text>
+<text x="128" y="114.1" font-size="12" fill="#1f2328">Jun</text>
+<text x="178" y="114.1" font-size="12" fill="#1f2328">bank</text>
+<text x="248" y="114.1" font-size="12" fill="#1f2328">200</text>
+<rect x="20" y="122" width="280" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="28" y="138.1" font-size="12" fill="#1f2328">t3</text>
+<text x="78" y="138.1" font-size="12" fill="#1f2328">A</text>
+<text x="128" y="138.1" font-size="12" fill="#1f2328">Jul</text>
+<text x="178" y="138.1" font-size="12" fill="#1f2328">wallet</text>
+<text x="248" y="138.1" font-size="12" fill="#1f2328">50</text>
+<rect x="20" y="146" width="280" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="28" y="162.1" font-size="12" fill="#1f2328">t4</text>
+<text x="78" y="162.1" font-size="12" fill="#1f2328">B</text>
+<text x="128" y="162.1" font-size="12" fill="#1f2328">Jul</text>
+<text x="178" y="162.1" font-size="12" fill="#1f2328">bank</text>
+<text x="248" y="162.1" font-size="12" fill="#1f2328">300</text>
+<rect x="340" y="50" width="150" height="120" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="150" x="415.0" y="80.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Combinations</text>
+<text data-b="150" x="415.0" y="99.5" text-anchor="middle" font-size="12.5" fill="#57606a">( )</text>
+<text data-b="150" x="415.0" y="116.5" text-anchor="middle" font-size="12.5" fill="#57606a">(month)</text>
+<text data-b="150" x="415.0" y="133.5" text-anchor="middle" font-size="12.5" fill="#57606a">(rail)</text>
+<text data-b="150" x="415.0" y="150.5" text-anchor="middle" font-size="12.5" fill="#57606a">(month, rail)</text>
+<rect x="530" y="50" width="220" height="120" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="220" x="640.0" y="80.5" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">One query, one scan</text>
+<text data-b="220" x="640.0" y="99.5" text-anchor="middle" font-size="12.5" fill="#ffffff">GROUP BY GROUPING SETS</text>
+<text data-b="220" x="640.0" y="116.5" text-anchor="middle" font-size="12.5" fill="#ffffff">( ), (month), (rail),</text>
+<text data-b="220" x="640.0" y="133.5" text-anchor="middle" font-size="12.5" fill="#ffffff">(month, rail)</text>
+<text data-b="220" x="640.0" y="150.5" text-anchor="middle" font-size="12.5" fill="#ffffff">users counted per set</text>
+<rect x="790" y="50" width="310" height="24" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="798" y="66.1" font-size="12" fill="#1f2328" font-weight="600">combination</text>
+<text x="890" y="66.1" font-size="12" fill="#1f2328" font-weight="600">month</text>
+<text x="940" y="66.1" font-size="12" fill="#1f2328" font-weight="600">rail</text>
+<text x="994" y="66.1" font-size="12" fill="#1f2328" font-weight="600">users</text>
+<text x="1044" y="66.1" font-size="12" fill="#1f2328" font-weight="600">amount</text>
+<rect x="790" y="74" width="310" height="24" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="798" y="90.1" font-size="12" fill="#1f2328">( )</text>
+<text x="890" y="90.1" font-size="12" fill="#1f2328">all</text>
+<text x="940" y="90.1" font-size="12" fill="#1f2328">all</text>
+<text x="994" y="90.1" font-size="12" fill="#1f2328">2</text>
+<text x="1044" y="90.1" font-size="12" fill="#1f2328">650</text>
+<rect x="790" y="98" width="310" height="24" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="798" y="114.1" font-size="12" fill="#1f2328">(month)</text>
+<text x="890" y="114.1" font-size="12" fill="#1f2328">Jun</text>
+<text x="940" y="114.1" font-size="12" fill="#1f2328">all</text>
+<text x="994" y="114.1" font-size="12" fill="#1f2328">1</text>
+<text x="1044" y="114.1" font-size="12" fill="#1f2328">300</text>
+<rect x="790" y="122" width="310" height="24" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="798" y="138.1" font-size="12" fill="#1f2328">(month)</text>
+<text x="890" y="138.1" font-size="12" fill="#1f2328">Jul</text>
+<text x="940" y="138.1" font-size="12" fill="#1f2328">all</text>
+<text x="994" y="138.1" font-size="12" fill="#1f2328">2</text>
+<text x="1044" y="138.1" font-size="12" fill="#1f2328">350</text>
+<rect x="790" y="146" width="310" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="798" y="162.1" font-size="12" fill="#1f2328">(rail)</text>
+<text x="890" y="162.1" font-size="12" fill="#1f2328">all</text>
+<text x="940" y="162.1" font-size="12" fill="#1f2328">wallet</text>
+<text x="994" y="162.1" font-size="12" fill="#1f2328">1</text>
+<text x="1044" y="162.1" font-size="12" fill="#1f2328">150</text>
+<rect x="790" y="170" width="310" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="798" y="186.1" font-size="12" fill="#1f2328">(rail)</text>
+<text x="890" y="186.1" font-size="12" fill="#1f2328">all</text>
+<text x="940" y="186.1" font-size="12" fill="#1f2328">bank</text>
+<text x="994" y="186.1" font-size="12" fill="#1f2328">2</text>
+<text x="1044" y="186.1" font-size="12" fill="#1f2328">500</text>
+<rect x="790" y="194" width="310" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="798" y="210.1" font-size="12" fill="#1f2328">(month, rail)</text>
+<text x="890" y="210.1" font-size="12" fill="#1f2328">Jun</text>
+<text x="940" y="210.1" font-size="12" fill="#1f2328">wallet</text>
+<text x="994" y="210.1" font-size="12" fill="#1f2328">1</text>
+<text x="1044" y="210.1" font-size="12" fill="#1f2328">100</text>
+<rect x="790" y="218" width="310" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="798" y="234.1" font-size="12" fill="#1f2328">(month, rail)</text>
+<text x="890" y="234.1" font-size="12" fill="#1f2328">Jun</text>
+<text x="940" y="234.1" font-size="12" fill="#1f2328">bank</text>
+<text x="994" y="234.1" font-size="12" fill="#1f2328">1</text>
+<text x="1044" y="234.1" font-size="12" fill="#1f2328">200</text>
+<rect x="790" y="242" width="310" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="798" y="258.1" font-size="12" fill="#1f2328">(month, rail)</text>
+<text x="890" y="258.1" font-size="12" fill="#1f2328">Jul</text>
+<text x="940" y="258.1" font-size="12" fill="#1f2328">wallet</text>
+<text x="994" y="258.1" font-size="12" fill="#1f2328">1</text>
+<text x="1044" y="258.1" font-size="12" fill="#1f2328">50</text>
+<rect x="790" y="266" width="310" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="798" y="282.1" font-size="12" fill="#1f2328">(month, rail)</text>
+<text x="890" y="282.1" font-size="12" fill="#1f2328">Jul</text>
+<text x="940" y="282.1" font-size="12" fill="#1f2328">bank</text>
+<text x="994" y="282.1" font-size="12" fill="#1f2328">1</text>
+<text x="1044" y="282.1" font-size="12" fill="#1f2328">300</text>
+<text x="20" y="330" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">5 · A USER DRAGS &quot;MONTH&quot;</text>
+<rect x="20" y="350" width="200" height="96" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="200" x="120.0" y="385.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Browser</text>
+<text data-b="200" x="120.0" y="404.5" text-anchor="middle" font-size="12.5" fill="#57606a">needs the set (month)</text>
+<text data-b="200" x="120.0" y="421.5" text-anchor="middle" font-size="12.5" fill="#57606a">and the set ( ) for the total</text>
+<rect x="340" y="350" width="290" height="24" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="348" y="366.1" font-size="12" fill="#1f2328" font-weight="600">month</text>
+<text x="458" y="366.1" font-size="12" fill="#1f2328" font-weight="600">users</text>
+<text x="548" y="366.1" font-size="12" fill="#1f2328" font-weight="600">amount</text>
+<rect x="340" y="374" width="290" height="24" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="348" y="390.1" font-size="12" fill="#1f2328">Jun</text>
+<text x="458" y="390.1" font-size="12" fill="#1f2328">1</text>
+<text x="548" y="390.1" font-size="12" fill="#1f2328">300</text>
+<rect x="340" y="398" width="290" height="24" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="348" y="414.1" font-size="12" fill="#1f2328">Jul</text>
+<text x="458" y="414.1" font-size="12" fill="#1f2328">2</text>
+<text x="548" y="414.1" font-size="12" fill="#1f2328">350</text>
+<rect x="340" y="422" width="290" height="24" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="348" y="438.1" font-size="12" fill="#1f2328">Total</text>
+<text x="458" y="438.1" font-size="12" fill="#1f2328">2</text>
+<text x="548" y="438.1" font-size="12" fill="#1f2328">650</text>
+<text x="560.0" y="506" text-anchor="middle" font-size="12" fill="#57606a">June has 1 user and July has 2, but the total is 2 and not 3, because user A is active in both months. The total is counted, never added.</text>
+<text x="790" y="390" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">reads the 3 green rows</text>
+</svg>

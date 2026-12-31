@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 400" width="1120" height="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Interviews, surveys and analyses are processed and drafted by an LLM, checked by a person and stored as findings; findings are used in project reports, through an assistant and when a new survey is written</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1120" height="400" fill="#ffffff"/>
+
+<g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M200 90.0H230V190.0H257"/>
+<path d="M200 190.0H257"/>
+<path d="M200 290.0H230V190.0H257"/>
+<path d="M430 190.0H487"/>
+<path d="M640 190.0H697"/>
+<path d="M860 190.0H917"/>
+<path d="M860 190.0H890V290.0H917"/>
+<path d="M345 140V90H917"/>
+</g>
+<text x="20" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">WHAT USERS SAY</text>
+<text x="260" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">DRAFT</text>
+<text x="490" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">CHECK</text>
+<text x="700" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">STORE</text>
+<text x="920" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">USE</text>
+<rect x="20" y="55" width="180" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="180" x="110.0" y="86.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Interviews</text>
+<text data-b="180" x="110.0" y="105.0" text-anchor="middle" font-size="12.5" fill="#57606a">audio recordings</text>
+<rect x="20" y="155" width="180" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="180" x="110.0" y="186.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Surveys</text>
+<text data-b="180" x="110.0" y="205.0" text-anchor="middle" font-size="12.5" fill="#57606a">answers of respondents</text>
+<rect x="20" y="255" width="180" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="180" x="110.0" y="286.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Analyses</text>
+<text data-b="180" x="110.0" y="305.0" text-anchor="middle" font-size="12.5" fill="#57606a">conclusions of analysts</text>
+<rect x="260" y="140" width="170" height="100" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="170" x="345.0" y="169.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">LLM draft</text>
+<text data-b="170" x="345.0" y="188.0" text-anchor="middle" font-size="12.5" fill="#57606a">transcribe or count first,</text>
+<text data-b="170" x="345.0" y="205.0" text-anchor="middle" font-size="12.5" fill="#57606a">then write from the</text>
+<text data-b="170" x="345.0" y="222.0" text-anchor="middle" font-size="12.5" fill="#57606a">source only</text>
+<rect x="490" y="140" width="150" height="100" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="150" x="565.0" y="177.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Person</text>
+<text data-b="150" x="565.0" y="196.5" text-anchor="middle" font-size="12.5" fill="#57606a">chooses the evidence</text>
+<text data-b="150" x="565.0" y="213.5" text-anchor="middle" font-size="12.5" fill="#57606a">and approves</text>
+<rect x="700" y="140" width="160" height="100" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="160" x="780.0" y="177.5" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Findings</text>
+<text data-b="160" x="780.0" y="196.5" text-anchor="middle" font-size="12.5" fill="#ffffff">conclusion, evidence,</text>
+<text data-b="160" x="780.0" y="213.5" text-anchor="middle" font-size="12.5" fill="#ffffff">source, reviewer</text>
+<rect x="920" y="55" width="180" height="70" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="180" x="1010.0" y="86.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Project report</text>
+<text data-b="180" x="1010.0" y="105.0" text-anchor="middle" font-size="12.5" fill="#57606a">many interviews together</text>
+<rect x="920" y="155" width="180" height="70" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="180" x="1010.0" y="186.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">AI assistant</text>
+<text data-b="180" x="1010.0" y="205.0" text-anchor="middle" font-size="12.5" fill="#57606a">search in plain words</text>
+<rect x="920" y="255" width="180" height="70" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="180" x="1010.0" y="286.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Next survey</text>
+<text data-b="180" x="1010.0" y="305.0" text-anchor="middle" font-size="12.5" fill="#57606a">asks only what is missing</text>
+<text x="560.0" y="386" text-anchor="middle" font-size="12" fill="#57606a">Next to a finding, the number for the same segment comes from Analytics Space or the Semantic Layer.</text>
+<text x="630" y="83" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">transcripts of all interviews in a project</text>
+</svg>

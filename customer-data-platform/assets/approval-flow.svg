@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 280" width="1120" height="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Approval flow: the requester sets up and logs the message, then CRM, marketing and product approve; any rejection sends it back to the tracker</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1120" height="280" fill="#ffffff"/>
+
+<g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M180 105.0H217"/>
+<path d="M370 105.0H417"/>
+<path d="M565 105.0H602"/>
+<path d="M750 105.0H787"/>
+<path d="M935 105.0H977"/>
+<path d="M492 140V200" marker-end="none"/>
+<path d="M677 140V200" marker-end="none"/>
+<path d="M862 140V200" marker-end="none"/>
+<path d="M862 200H295V143"/>
+</g>
+<text x="20" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">REQUEST</text>
+<text x="420" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">THREE APPROVALS</text>
+<text x="980" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">SEND</text>
+<rect x="20" y="70" width="160" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="160" x="100.0" y="92.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Set up</text>
+<text data-b="160" x="100.0" y="111.5" text-anchor="middle" font-size="12.5" fill="#57606a">the requester prepares</text>
+<text data-b="160" x="100.0" y="128.5" text-anchor="middle" font-size="12.5" fill="#57606a">the message</text>
+<rect x="220" y="70" width="150" height="70" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="150" x="295.0" y="101.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Request tracker</text>
+<text data-b="150" x="295.0" y="120.0" text-anchor="middle" font-size="12.5" fill="#57606a">logged here</text>
+<rect x="420" y="70" width="145" height="70" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="145" x="492.5" y="101.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">CRM</text>
+<text data-b="145" x="492.5" y="120.0" text-anchor="middle" font-size="12.5" fill="#57606a">logic, timing, topic</text>
+<rect x="605" y="70" width="145" height="70" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="145" x="677.5" y="101.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Marketing</text>
+<text data-b="145" x="677.5" y="120.0" text-anchor="middle" font-size="12.5" fill="#57606a">copy, image</text>
+<rect x="790" y="70" width="145" height="70" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="145" x="862.5" y="101.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Product</text>
+<text data-b="145" x="862.5" y="120.0" text-anchor="middle" font-size="12.5" fill="#57606a">copy, image</text>
+<rect x="980" y="70" width="120" height="70" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="120" x="1040.0" y="109.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Run</text>
+<text x="560.0" y="266" text-anchor="middle" font-size="12" fill="#57606a">A message runs only when all three teams approve it.</text>
+<text x="583.5" y="97.0" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">yes</text>
+<text x="768.5" y="97.0" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">yes</text>
+<text x="956.0" y="97.0" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">yes</text>
+<text x="580" y="194" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">no: back to the tracker</text>
+</svg>

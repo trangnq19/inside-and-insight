@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Technical architecture: Airflow builds the datamart in BigQuery every day; Python generators write cube files that a browser lookup reads; metric definitions in YAML guide Claude, which queries the datamart through MCP at request time; research findings are transcribed, reviewed and stored in Postgres, then served by an API</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1120" height="560" fill="#ffffff"/>
+
+<g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M165 200.0H187"/>
+<path d="M370 108H417"/>
+<path d="M370 253H417"/>
+<path d="M620 108.0H657"/>
+<path d="M860 108.0H897"/>
+<path d="M620 253.0H657"/>
+<path d="M860 253.0H897"/>
+<path d="M370 330H1000V304"/>
+<path d="M165 468.0H417"/>
+<path d="M280 340V441H417" stroke-dasharray="5 4"/>
+<path d="M620 468.0H657"/>
+<path d="M860 468.0H897"/>
+</g>
+<text x="20" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">SOURCES</text>
+<text x="190" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">DAILY BUILD</text>
+<text x="420" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">PREPARE</text>
+<text x="660" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">STORE</text>
+<text x="900" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">ANSWER</text>
+<rect x="10" y="150" width="155" height="100" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="155" x="87.5" y="179.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Quantitative data</text>
+<text data-b="155" x="87.5" y="198.0" text-anchor="middle" font-size="12.5" fill="#57606a">raw tables: ledger,</text>
+<text data-b="155" x="87.5" y="215.0" text-anchor="middle" font-size="12.5" fill="#57606a">accounts, app events</text>
+<text data-b="155" x="87.5" y="232.0" text-anchor="middle" font-size="12.5" fill="#57606a">(BigQuery)</text>
+<rect x="190" y="60" width="180" height="280" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="180" x="280.0" y="153.5" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Product datamart</text>
+<text data-b="180" x="280.0" y="172.5" text-anchor="middle" font-size="12.5" fill="#ffffff">BigQuery SQL,</text>
+<text data-b="180" x="280.0" y="189.5" text-anchor="middle" font-size="12.5" fill="#ffffff">one Airflow DAG</text>
+<text data-b="180" x="280.0" y="206.5" text-anchor="middle" font-size="12.5" fill="#ffffff"></text>
+<text data-b="180" x="280.0" y="223.5" text-anchor="middle" font-size="12.5" fill="#ffffff">bronze: raw</text>
+<text data-b="180" x="280.0" y="240.5" text-anchor="middle" font-size="12.5" fill="#ffffff">silver: core</text>
+<text data-b="180" x="280.0" y="257.5" text-anchor="middle" font-size="12.5" fill="#ffffff">gold: derived, serving</text>
+<rect x="420" y="60" width="200" height="96" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="200" x="520.0" y="87.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Cube build</text>
+<text data-b="200" x="520.0" y="106.0" text-anchor="middle" font-size="12.5" fill="#57606a">Python lists the field</text>
+<text data-b="200" x="520.0" y="123.0" text-anchor="middle" font-size="12.5" fill="#57606a">combinations, one SQL</text>
+<text data-b="200" x="520.0" y="140.0" text-anchor="middle" font-size="12.5" fill="#57606a">query counts them all</text>
+<rect x="660" y="60" width="200" height="96" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="200" x="760.0" y="87.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Cube files</text>
+<text data-b="200" x="760.0" y="106.0" text-anchor="middle" font-size="12.5" fill="#57606a">stored answers for every</text>
+<text data-b="200" x="760.0" y="123.0" text-anchor="middle" font-size="12.5" fill="#57606a">combination, saved only</text>
+<text data-b="200" x="760.0" y="140.0" text-anchor="middle" font-size="12.5" fill="#57606a">if the checks pass</text>
+<rect x="900" y="60" width="200" height="96" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="200" x="1000.0" y="87.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Analytics Space</text>
+<text data-b="200" x="1000.0" y="106.0" text-anchor="middle" font-size="12.5" fill="#57606a">React app; TypeScript</text>
+<text data-b="200" x="1000.0" y="123.0" text-anchor="middle" font-size="12.5" fill="#57606a">lookup in the browser,</text>
+<text data-b="200" x="1000.0" y="140.0" text-anchor="middle" font-size="12.5" fill="#57606a">no query on click</text>
+<rect x="420" y="205" width="200" height="96" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="200" x="520.0" y="240.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Metric registry</text>
+<text data-b="200" x="520.0" y="259.5" text-anchor="middle" font-size="12.5" fill="#57606a">YAML: how to count the</text>
+<text data-b="200" x="520.0" y="276.5" text-anchor="middle" font-size="12.5" fill="#57606a">datamart tables</text>
+<rect x="660" y="205" width="200" height="96" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="200" x="760.0" y="240.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Context for Claude</text>
+<text data-b="200" x="760.0" y="259.5" text-anchor="middle" font-size="12.5" fill="#57606a">registry, knowledge</text>
+<text data-b="200" x="760.0" y="276.5" text-anchor="middle" font-size="12.5" fill="#57606a">base, working rules</text>
+<rect x="900" y="205" width="200" height="96" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="200" x="1000.0" y="232.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Claude + MCP</text>
+<text data-b="200" x="1000.0" y="251.0" text-anchor="middle" font-size="12.5" fill="#57606a">finds the definition,</text>
+<text data-b="200" x="1000.0" y="268.0" text-anchor="middle" font-size="12.5" fill="#57606a">queries, compares,</text>
+<text data-b="200" x="1000.0" y="285.0" text-anchor="middle" font-size="12.5" fill="#57606a">then answers</text>
+<rect x="10" y="420" width="155" height="96" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="155" x="87.5" y="447.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Qualitative data</text>
+<text data-b="155" x="87.5" y="466.0" text-anchor="middle" font-size="12.5" fill="#57606a">user research:</text>
+<text data-b="155" x="87.5" y="483.0" text-anchor="middle" font-size="12.5" fill="#57606a">interviews, surveys,</text>
+<text data-b="155" x="87.5" y="500.0" text-anchor="middle" font-size="12.5" fill="#57606a">reports</text>
+<rect x="420" y="420" width="200" height="96" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="200" x="520.0" y="447.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Draft and check</text>
+<text data-b="200" x="520.0" y="466.0" text-anchor="middle" font-size="12.5" fill="#57606a">LLM drafts, a person</text>
+<text data-b="200" x="520.0" y="483.0" text-anchor="middle" font-size="12.5" fill="#57606a">checks and chooses</text>
+<text data-b="200" x="520.0" y="500.0" text-anchor="middle" font-size="12.5" fill="#57606a">the segment</text>
+<rect x="660" y="420" width="200" height="96" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="200" x="760.0" y="455.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Findings</text>
+<text data-b="200" x="760.0" y="474.5" text-anchor="middle" font-size="12.5" fill="#57606a">Postgres,</text>
+<text data-b="200" x="760.0" y="491.5" text-anchor="middle" font-size="12.5" fill="#57606a">one row per finding</text>
+<rect x="900" y="420" width="200" height="96" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="200" x="1000.0" y="455.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Insight Hub</text>
+<text data-b="200" x="1000.0" y="474.5" text-anchor="middle" font-size="12.5" fill="#57606a">React app, Express API,</text>
+<text data-b="200" x="1000.0" y="491.5" text-anchor="middle" font-size="12.5" fill="#57606a">read-only MCP tools</text>
+<text x="560.0" y="546" text-anchor="middle" font-size="12" fill="#57606a">Analytics Space reads results calculated once a day. Claude queries when asked. Insight Hub reads findings that people have approved.</text>
+<text x="700" y="323" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">query through MCP when someone asks</text>
+<text x="290" y="385" text-anchor="start" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">same segment names</text>
+</svg>

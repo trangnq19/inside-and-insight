@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Medallion layers of the product datamart, with one person followed through them: raw keeps five ledger entries as they arrive; core finds the person and removes the double row; derived gives each month a label; serving counts everyone by month</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1120" height="520" fill="#ffffff"/>
+<rect x="10" y="58" width="262" height="418" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="292" y="58" width="262" height="418" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="574" y="58" width="536" height="418" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2" stroke-dasharray="5 4"/>
+<g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M262 128.0H299"/>
+<path d="M544 128.0H581"/>
+<path d="M832 128.0H849"/>
+</g>
+<text x="20" y="26" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">BRONZE</text>
+<text x="302" y="26" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">SILVER</text>
+<text x="584" y="26" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">GOLD</text>
+<rect x="20" y="72" width="242" height="112" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="242" x="141.0" y="107.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">raw</text>
+<text data-b="242" x="141.0" y="126.0" text-anchor="middle" font-size="12.5" fill="#57606a">stores what the source sends</text>
+<text data-b="242" x="141.0" y="143.0" text-anchor="middle" font-size="12.5" fill="#57606a">changes nothing</text>
+<text data-b="242" x="141.0" y="160.0" text-anchor="middle" font-size="12.5" fill="#57606a">one row = one ledger entry</text>
+<rect x="302" y="72" width="242" height="112" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="242" x="423.0" y="107.0" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">core</text>
+<text data-b="242" x="423.0" y="126.0" text-anchor="middle" font-size="12.5" fill="#ffffff">finds the right person</text>
+<text data-b="242" x="423.0" y="143.0" text-anchor="middle" font-size="12.5" fill="#ffffff">removes the double row</text>
+<text data-b="242" x="423.0" y="160.0" text-anchor="middle" font-size="12.5" fill="#ffffff">one row = one movement of money</text>
+<rect x="584" y="72" width="248" height="112" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="248" x="708.0" y="107.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">derived</text>
+<text data-b="248" x="708.0" y="126.0" text-anchor="middle" font-size="12.5" fill="#57606a">groups by person and month</text>
+<text data-b="248" x="708.0" y="143.0" text-anchor="middle" font-size="12.5" fill="#57606a">compares with the month before</text>
+<text data-b="248" x="708.0" y="160.0" text-anchor="middle" font-size="12.5" fill="#57606a">one row = one person in one month</text>
+<rect x="852" y="72" width="248" height="112" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="248" x="976.0" y="107.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">serving</text>
+<text data-b="248" x="976.0" y="126.0" text-anchor="middle" font-size="12.5" fill="#57606a">counts all people</text>
+<text data-b="248" x="976.0" y="143.0" text-anchor="middle" font-size="12.5" fill="#57606a">prepares the table for a reader</text>
+<text data-b="248" x="976.0" y="160.0" text-anchor="middle" font-size="12.5" fill="#57606a">one row = one month</text>
+<text x="20" y="222" font-size="12.5" font-weight="600" fill="#1f2328">person p00146: 5 entries</text>
+<text x="302" y="222" font-size="12.5" font-weight="600" fill="#1f2328">same person: 4 clean rows</text>
+<text x="584" y="222" font-size="12.5" font-weight="600" fill="#1f2328">same person: a history</text>
+<text x="852" y="222" font-size="12.5" font-weight="600" fill="#1f2328">everyone: totals per month</text>
+<rect x="20" y="234" width="242" height="24" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="28" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">date</text>
+<text x="80" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">person in</text>
+<text x="162" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">status</text>
+<text x="224" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">amt</text>
+<rect x="20" y="258" width="242" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="28" y="274.1" font-size="11.5" fill="#1f2328">27 Jan</text>
+<text x="80" y="274.1" font-size="11.5" fill="#1f2328">user_id</text>
+<text x="162" y="274.1" font-size="11.5" fill="#1f2328">process.</text>
+<text x="224" y="274.1" font-size="11.5" fill="#1f2328">1.31M</text>
+<rect x="20" y="282" width="242" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="28" y="298.1" font-size="11.5" fill="#1f2328">20 Apr</text>
+<text x="80" y="298.1" font-size="11.5" fill="#1f2328">bank_payer</text>
+<text x="162" y="298.1" font-size="11.5" fill="#1f2328">success</text>
+<text x="224" y="298.1" font-size="11.5" fill="#1f2328">1.90M</text>
+<rect x="20" y="306" width="242" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="28" y="322.1" font-size="11.5" fill="#1f2328">16 Jun</text>
+<text x="80" y="322.1" font-size="11.5" fill="#1f2328">parent row</text>
+<text x="162" y="322.1" font-size="11.5" fill="#1f2328">success</text>
+<text x="224" y="322.1" font-size="11.5" fill="#1f2328">800K</text>
+<rect x="20" y="330" width="242" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="28" y="346.1" font-size="11.5" fill="#1f2328">16 Jun</text>
+<text x="80" y="346.1" font-size="11.5" fill="#1f2328">child row</text>
+<text x="162" y="346.1" font-size="11.5" fill="#1f2328">success</text>
+<text x="224" y="346.1" font-size="11.5" fill="#1f2328">430K</text>
+<rect x="20" y="354" width="242" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="28" y="370.1" font-size="11.5" fill="#1f2328">16 Jun</text>
+<text x="80" y="370.1" font-size="11.5" fill="#1f2328">child row</text>
+<text x="162" y="370.1" font-size="11.5" fill="#1f2328">success</text>
+<text x="224" y="370.1" font-size="11.5" fill="#1f2328">370K</text>
+<rect x="302" y="234" width="242" height="24" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="310" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">date</text>
+<text x="366" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">person</text>
+<text x="432" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">active?</text>
+<text x="496" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">amount</text>
+<rect x="302" y="258" width="242" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="310" y="274.1" font-size="11.5" fill="#1f2328">27 Jan</text>
+<text x="366" y="274.1" font-size="11.5" fill="#1f2328">p00146</text>
+<text x="432" y="274.1" font-size="11.5" fill="#1f2328">yes</text>
+<text x="496" y="274.1" font-size="11.5" fill="#1f2328">1.31M</text>
+<rect x="302" y="282" width="242" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="310" y="298.1" font-size="11.5" fill="#1f2328">20 Apr</text>
+<text x="366" y="298.1" font-size="11.5" fill="#1f2328">p00146</text>
+<text x="432" y="298.1" font-size="11.5" fill="#1f2328">yes</text>
+<text x="496" y="298.1" font-size="11.5" fill="#1f2328">1.90M</text>
+<rect x="302" y="306" width="242" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="310" y="322.1" font-size="11.5" fill="#1f2328">16 Jun</text>
+<text x="366" y="322.1" font-size="11.5" fill="#1f2328">p00146</text>
+<text x="432" y="322.1" font-size="11.5" fill="#1f2328">yes</text>
+<text x="496" y="322.1" font-size="11.5" fill="#1f2328">430K</text>
+<rect x="302" y="330" width="242" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="310" y="346.1" font-size="11.5" fill="#1f2328">16 Jun</text>
+<text x="366" y="346.1" font-size="11.5" fill="#1f2328">p00146</text>
+<text x="432" y="346.1" font-size="11.5" fill="#1f2328">yes</text>
+<text x="496" y="346.1" font-size="11.5" fill="#1f2328">370K</text>
+<rect x="584" y="234" width="248" height="24" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="592" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">month</text>
+<text x="652" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">label</text>
+<text x="760" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">payments</text>
+<rect x="584" y="258" width="248" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="592" y="274.1" font-size="11.5" fill="#1f2328">Jan</text>
+<text x="652" y="274.1" font-size="11.5" fill="#1f2328">new</text>
+<text x="760" y="274.1" font-size="11.5" fill="#1f2328">1</text>
+<rect x="584" y="282" width="248" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="592" y="298.1" font-size="11.5" fill="#1f2328">Feb</text>
+<text x="652" y="298.1" font-size="11.5" fill="#1f2328">churned</text>
+<text x="760" y="298.1" font-size="11.5" fill="#1f2328">0</text>
+<rect x="584" y="306" width="248" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="592" y="322.1" font-size="11.5" fill="#1f2328">Apr</text>
+<text x="652" y="322.1" font-size="11.5" fill="#1f2328">resurrected</text>
+<text x="760" y="322.1" font-size="11.5" fill="#1f2328">1</text>
+<rect x="584" y="330" width="248" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="592" y="346.1" font-size="11.5" fill="#1f2328">May</text>
+<text x="652" y="346.1" font-size="11.5" fill="#1f2328">churned</text>
+<text x="760" y="346.1" font-size="11.5" fill="#1f2328">0</text>
+<rect x="584" y="354" width="248" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="592" y="370.1" font-size="11.5" fill="#1f2328">Jun</text>
+<text x="652" y="370.1" font-size="11.5" fill="#1f2328">resurrected</text>
+<text x="760" y="370.1" font-size="11.5" fill="#1f2328">2</text>
+<rect x="852" y="234" width="248" height="24" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="860" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">month</text>
+<text x="916" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">active</text>
+<text x="978" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">new</text>
+<text x="1028" y="250.1" font-size="11.5" fill="#1f2328" font-weight="600">resurrected</text>
+<rect x="852" y="258" width="248" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="860" y="274.1" font-size="11.5" fill="#1f2328">Jan</text>
+<text x="916" y="274.1" font-size="11.5" fill="#1f2328">511</text>
+<text x="978" y="274.1" font-size="11.5" fill="#1f2328">511</text>
+<text x="1028" y="274.1" font-size="11.5" fill="#1f2328">0</text>
+<rect x="852" y="282" width="248" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="860" y="298.1" font-size="11.5" fill="#1f2328">Apr</text>
+<text x="916" y="298.1" font-size="11.5" fill="#1f2328">478</text>
+<text x="978" y="298.1" font-size="11.5" fill="#1f2328">108</text>
+<text x="1028" y="298.1" font-size="11.5" fill="#1f2328">148</text>
+<rect x="852" y="306" width="248" height="24" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="860" y="322.1" font-size="11.5" fill="#1f2328">Jun</text>
+<text x="916" y="322.1" font-size="11.5" fill="#1f2328">499</text>
+<text x="978" y="322.1" font-size="11.5" fill="#1f2328">54</text>
+<text x="1028" y="322.1" font-size="11.5" fill="#1f2328">208</text>
+<text x="20" y="406" font-size="12.5" fill="#57606a">Problem: the person is in two</text>
+<text x="20" y="424" font-size="12.5" fill="#57606a">different columns, and 800K is</text>
+<text x="20" y="442" font-size="12.5" fill="#57606a">stored again as 430K + 370K.</text>
+<text x="302" y="406" font-size="12.5" fill="#57606a">Solved: one person column,</text>
+<text x="302" y="424" font-size="12.5" fill="#57606a">and the parent row is gone.</text>
+<text x="302" y="442" font-size="12.5" fill="#57606a">The June total is 800K again.</text>
+<text x="584" y="406" font-size="12.5" fill="#57606a">New: the person left twice and</text>
+<text x="584" y="424" font-size="12.5" fill="#57606a">came back twice. The ledger</text>
+<text x="584" y="442" font-size="12.5" fill="#57606a">alone cannot show this.</text>
+<text x="852" y="406" font-size="12.5" fill="#57606a">Ready: a dashboard reads one</text>
+<text x="852" y="424" font-size="12.5" fill="#57606a">row and needs no rule of</text>
+<text x="852" y="442" font-size="12.5" fill="#57606a">its own.</text>
+<text x="560.0" y="506" text-anchor="middle" font-size="12" fill="#57606a">Analytics Space, the Semantic Layer, Insight Hub, dashboards and CRM segments read silver or gold, never bronze.</text>
+<text x="20" y="45" text-anchor="start" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">keep the data as it arrives</text>
+<text x="302" y="45" text-anchor="start" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">make every row correct</text>
+<text x="584" y="45" text-anchor="start" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">turn rows into answers</text>
+</svg>

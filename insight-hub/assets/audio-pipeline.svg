@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 370" width="1120" height="370" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Audio pipeline: direct upload, split long audio, signed link, transcription with speaker separation, segments joined and saved as one draft</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1120" height="370" fill="#ffffff"/>
+
+<g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M180 152.0H227"/>
+<path d="M380 152.0H403.5V77.0H427"/>
+<path d="M380 152.0H403.5V285.0H427"/>
+<path d="M610 77.0H957"/>
+<path d="M610 285.0H657"/>
+<path d="M750.0 245V192"/>
+<path d="M840 157.0H865V285.0H887"/>
+<path d="M1030.0 245V112"/>
+<path d="M100 184V346H750V328"/>
+</g>
+<text x="20" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">UPLOAD</text>
+<text x="230" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">PREPARE</text>
+<text x="660" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">TRANSCRIBE</text>
+<text x="960" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">EDIT</text>
+<rect x="20" y="120" width="160" height="64" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="160" x="100.0" y="148.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Browser</text>
+<text data-b="160" x="100.0" y="167.0" text-anchor="middle" font-size="12.5" fill="#57606a">measures the length</text>
+<rect x="230" y="120" width="150" height="64" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="150" x="305.0" y="156.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Short audio?</text>
+<rect x="430" y="45" width="180" height="64" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="180" x="520.0" y="73.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Transcribe</text>
+<text data-b="180" x="520.0" y="92.0" text-anchor="middle" font-size="12.5" fill="#57606a">in one call</text>
+<rect x="430" y="245" width="180" height="80" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="180" x="520.0" y="272.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Split function</text>
+<text data-b="180" x="520.0" y="291.5" text-anchor="middle" font-size="12.5" fill="#57606a">mono, 16 kHz,</text>
+<text data-b="180" x="520.0" y="308.5" text-anchor="middle" font-size="12.5" fill="#57606a">fixed-length segments</text>
+<rect x="660" y="245" width="180" height="80" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="180" x="750.0" y="272.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Object storage</text>
+<text data-b="180" x="750.0" y="291.5" text-anchor="middle" font-size="12.5" fill="#57606a">read through a link</text>
+<text data-b="180" x="750.0" y="308.5" text-anchor="middle" font-size="12.5" fill="#57606a">that lasts 1 hour</text>
+<rect x="660" y="125" width="180" height="64" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="180" x="750.0" y="153.0" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Transcription API</text>
+<text data-b="180" x="750.0" y="172.0" text-anchor="middle" font-size="12.5" fill="#ffffff">separates the speakers</text>
+<rect x="960" y="45" width="140" height="64" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="140" x="1030.0" y="73.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Transcript</text>
+<text data-b="140" x="1030.0" y="92.0" text-anchor="middle" font-size="12.5" fill="#57606a">ready to edit</text>
+<rect x="890" y="245" width="210" height="80" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="210" x="995.0" y="272.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Two workers in parallel</text>
+<text data-b="210" x="995.0" y="291.5" text-anchor="middle" font-size="12.5" fill="#57606a">join the segments,</text>
+<text data-b="210" x="995.0" y="308.5" text-anchor="middle" font-size="12.5" fill="#57606a">then save one draft</text>
+<text x="405" y="72" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">yes</text>
+<text x="395" y="240" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">no</text>
+<text x="758.0" y="222.5" text-anchor="start" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">signed link</text>
+<text x="300" y="339" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">the file is uploaded directly to storage</text>
+</svg>

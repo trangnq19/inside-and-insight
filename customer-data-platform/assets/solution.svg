@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Three levels. Foundation: user profiling and customer journey map. Middle: the CDP collects data, builds one profile, finds changes and sends messages. Top: user personas and campaign effectiveness. Results improve the foundation</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1120" height="560" fill="#ffffff"/>
+<rect x="10" y="10" width="1040" height="150" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="10" y="190" width="1040" height="150" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="10" y="370" width="1040" height="170" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2" stroke-dasharray="5 4"/>
+<g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M264 275.0H281"/>
+<path d="M520 275.0H537"/>
+<path d="M776 275.0H793"/>
+<path d="M273 370V343"/><path d="M273 190V163"/>
+<path d="M787 370V343"/><path d="M787 190V163"/>
+<path d="M1050 85H1090V455H1053" stroke-dasharray="5 4"/>
+</g>
+<text x="28" y="36" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">RESULTS · WHAT TEAMS WORK WITH</text>
+<text x="28" y="216" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">CDP · TURNS DATA INTO ACTION</text>
+<text x="28" y="396" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">FOUNDATION · WHAT HAS TO BE AGREED FIRST</text>
+<rect x="28" y="50" width="490" height="90" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="490" x="273.0" y="82.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">User personas</text>
+<text data-b="490" x="273.0" y="101.5" text-anchor="middle" font-size="12.5" fill="#57606a">Which kinds of customers do we have,</text>
+<text data-b="490" x="273.0" y="118.5" text-anchor="middle" font-size="12.5" fill="#57606a">and what does each kind need?</text>
+<rect x="542" y="50" width="490" height="90" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="490" x="787.0" y="82.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Campaign effectiveness</text>
+<text data-b="490" x="787.0" y="101.5" text-anchor="middle" font-size="12.5" fill="#57606a">Which message really helps,</text>
+<text data-b="490" x="787.0" y="118.5" text-anchor="middle" font-size="12.5" fill="#57606a">and for whom?</text>
+<rect x="28" y="230" width="236" height="90" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="236" x="146.0" y="262.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Collect</text>
+<text data-b="236" x="146.0" y="281.5" text-anchor="middle" font-size="12.5" fill="#57606a">orders, app events,</text>
+<text data-b="236" x="146.0" y="298.5" text-anchor="middle" font-size="12.5" fill="#57606a">tickets, accounts</text>
+<rect x="284" y="230" width="236" height="90" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="236" x="402.0" y="262.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Fill the profile</text>
+<text data-b="236" x="402.0" y="281.5" text-anchor="middle" font-size="12.5" fill="#57606a">one row for</text>
+<text data-b="236" x="402.0" y="298.5" text-anchor="middle" font-size="12.5" fill="#57606a">each customer</text>
+<rect x="540" y="230" width="236" height="90" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="236" x="658.0" y="262.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Find changes</text>
+<text data-b="236" x="658.0" y="281.5" text-anchor="middle" font-size="12.5" fill="#57606a">who is at a</text>
+<text data-b="236" x="658.0" y="298.5" text-anchor="middle" font-size="12.5" fill="#57606a">new step?</text>
+<rect x="796" y="230" width="236" height="90" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="236" x="914.0" y="262.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Send</text>
+<text data-b="236" x="914.0" y="281.5" text-anchor="middle" font-size="12.5" fill="#57606a">start the right</text>
+<text data-b="236" x="914.0" y="298.5" text-anchor="middle" font-size="12.5" fill="#57606a">message</text>
+<rect x="28" y="410" width="490" height="112" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="490" x="273.0" y="453.5" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">User profiling</text>
+<text data-b="490" x="273.0" y="472.5" text-anchor="middle" font-size="12.5" fill="#ffffff">What do we have to know about a customer?</text>
+<text data-b="490" x="273.0" y="489.5" text-anchor="middle" font-size="12.5" fill="#ffffff">who · orders · payment · app · satisfaction · stage</text>
+<rect x="542" y="410" width="490" height="112" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="490" x="787.0" y="453.5" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Customer journey map</text>
+<text data-b="490" x="787.0" y="472.5" text-anchor="middle" font-size="12.5" fill="#ffffff">Where can a customer be, and what helps there?</text>
+<text data-b="490" x="787.0" y="489.5" text-anchor="middle" font-size="12.5" fill="#ffffff">sign-up · first order · booking · regular · leaving</text>
+<text transform="translate(1108 270) rotate(-90)" text-anchor="middle" font-size="12" fill="#57606a">learn and improve</text>
+
+</svg>

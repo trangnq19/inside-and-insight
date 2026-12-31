@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Context for Claude with a feedback loop: a metric registry, a knowledge base and working rules guide Claude, which queries the datamart through MCP and answers; corrections, missing metrics and failed checks are collected, a person finds the cause, and the right part of the context is updated and tested</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1120" height="620" fill="#ffffff"/>
+<rect x="10" y="42" width="310" height="338" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2" stroke-dasharray="5 4"/>
+<g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M310 98.0H477"/>
+<path d="M310 211.0H477"/>
+<path d="M310 324.0H477"/>
+<path d="M670 98.0H737"/>
+<path d="M890 98.0H947"/>
+<path d="M670 324.0H737"/>
+<path d="M920.0 370V452"/>
+<path d="M740 505.0H673"/>
+<path d="M400 505.0H313"/>
+<path d="M165 455V384"/>
+</g>
+<text x="20" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">CONTEXT GIVEN TO CLAUDE</text>
+<text x="480" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">REASONING</text>
+<text x="740" y="28" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">DATA</text>
+<text x="740" y="258" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">RESULT</text>
+<text x="20" y="438" font-size="12" font-weight="600" letter-spacing=".06em" fill="#57606a">FEEDBACK LOOP</text>
+<rect x="20" y="52" width="290" height="92" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="290" x="165.0" y="85.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Metric registry (YAML)</text>
+<text data-b="290" x="165.0" y="104.5" text-anchor="middle" font-size="12.5" fill="#57606a">the exact rule for each number:</text>
+<text data-b="290" x="165.0" y="121.5" text-anchor="middle" font-size="12.5" fill="#57606a">table, formula, filters, can it be added up</text>
+<rect x="20" y="165" width="290" height="92" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="290" x="165.0" y="198.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Knowledge base (Markdown)</text>
+<text data-b="290" x="165.0" y="217.5" text-anchor="middle" font-size="12.5" fill="#57606a">the meaning around the number: business</text>
+<text data-b="290" x="165.0" y="234.5" text-anchor="middle" font-size="12.5" fill="#57606a">terms, known data problems, past findings</text>
+<rect x="20" y="278" width="290" height="92" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="290" x="165.0" y="311.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Working rules</text>
+<text data-b="290" x="165.0" y="330.5" text-anchor="middle" font-size="12.5" fill="#57606a">how to behave: when to ask back,</text>
+<text data-b="290" x="165.0" y="347.5" text-anchor="middle" font-size="12.5" fill="#57606a">what to refuse, how to check</text>
+<rect x="480" y="52" width="190" height="318" rx="8" fill="#0969da" stroke="#0969da" stroke-width="1.2"/>
+<text data-b="190" x="575.0" y="164.5" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Claude</text>
+<text data-b="190" x="575.0" y="183.5" text-anchor="middle" font-size="12.5" fill="#ffffff">1. understand the question</text>
+<text data-b="190" x="575.0" y="200.5" text-anchor="middle" font-size="12.5" fill="#ffffff">2. find the metric</text>
+<text data-b="190" x="575.0" y="217.5" text-anchor="middle" font-size="12.5" fill="#ffffff">3. ask if it is unclear</text>
+<text data-b="190" x="575.0" y="234.5" text-anchor="middle" font-size="12.5" fill="#ffffff">4. read the data</text>
+<text data-b="190" x="575.0" y="251.5" text-anchor="middle" font-size="12.5" fill="#ffffff">5. compare</text>
+<text data-b="190" x="575.0" y="268.5" text-anchor="middle" font-size="12.5" fill="#ffffff">6. answer</text>
+<rect x="740" y="52" width="150" height="92" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="150" x="815.0" y="94.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">MCP</text>
+<text data-b="150" x="815.0" y="113.0" text-anchor="middle" font-size="12.5" fill="#57606a">runs the query</text>
+<rect x="950" y="52" width="150" height="92" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="150" x="1025.0" y="94.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Product datamart</text>
+<text data-b="150" x="1025.0" y="113.0" text-anchor="middle" font-size="12.5" fill="#57606a">tested tables</text>
+<rect x="740" y="278" width="360" height="92" rx="8" fill="#dafbe1" stroke="#4ac26b" stroke-width="1.2"/>
+<text data-b="360" x="920.0" y="311.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Answer</text>
+<text data-b="360" x="920.0" y="330.5" text-anchor="middle" font-size="12.5" fill="#57606a">391 active accounts in June</text>
+<text data-b="360" x="920.0" y="347.5" text-anchor="middle" font-size="12.5" fill="#57606a">definition: accounts with at least one counted user action</text>
+<rect x="740" y="455" width="360" height="100" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+<text data-b="360" x="920.0" y="484.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">1. Collect signals</text>
+<text data-b="360" x="920.0" y="503.0" text-anchor="middle" font-size="12.5" fill="#57606a">a person corrects the answer</text>
+<text data-b="360" x="920.0" y="520.0" text-anchor="middle" font-size="12.5" fill="#57606a">no metric exists for the question</text>
+<text data-b="360" x="920.0" y="537.0" text-anchor="middle" font-size="12.5" fill="#57606a">the two checks do not agree</text>
+<rect x="400" y="455" width="270" height="100" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1.2"/>
+<text data-b="270" x="535.0" y="484.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">2. Find the cause</text>
+<text data-b="270" x="535.0" y="503.0" text-anchor="middle" font-size="12.5" fill="#57606a">a person decides what was wrong:</text>
+<text data-b="270" x="535.0" y="520.0" text-anchor="middle" font-size="12.5" fill="#57606a">the rule, the meaning</text>
+<text data-b="270" x="535.0" y="537.0" text-anchor="middle" font-size="12.5" fill="#57606a">or the behavior</text>
+<rect x="20" y="455" width="290" height="100" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.2"/>
+<text data-b="290" x="165.0" y="484.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">3. Update and test</text>
+<text data-b="290" x="165.0" y="503.0" text-anchor="middle" font-size="12.5" fill="#57606a">change the right part of the context,</text>
+<text data-b="290" x="165.0" y="520.0" text-anchor="middle" font-size="12.5" fill="#57606a">add the case as a test question,</text>
+<text data-b="290" x="165.0" y="537.0" text-anchor="middle" font-size="12.5" fill="#57606a">run all test questions again</text>
+<text x="560.0" y="606" text-anchor="middle" font-size="12" fill="#57606a">Every mistake should change the context once and leave a test behind, so that the same mistake does not return.</text>
+<text x="393.5" y="90.0" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">look up by name</text>
+<text x="393.5" y="203.0" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">search by keyword</text>
+<text x="393.5" y="316.0" text-anchor="middle" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">read at the start</text>
+<text x="175" y="425" text-anchor="start" font-size="12" fill="#57606a" stroke="#ffffff" stroke-width="4" paint-order="stroke">published only if every test passes</text>
+</svg>
